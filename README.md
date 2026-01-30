@@ -20,6 +20,10 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## ReState
+
+App state is managed with [ReState](https://restate.netlify.app/) (`@restate/core`). The store is defined in `src/store.ts`; use `useAppState`, `useSelector`, and `useNext` in **client components** (with `"use client"`). See `src/app/components/ReStateDemo.tsx` for an example.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
